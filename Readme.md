@@ -54,5 +54,5 @@ contributions are welcome.
 
 ## License
 
-Atlas Cataclysm is released under the GNU General Public License (GPL).
-See the license text included with the addon for the full terms.
+Atlas Cataclysm is released under the GNU General Public License (GPL), version 2 or
+(at your option) any later version. See the `LICENSE` file for the full license text.
