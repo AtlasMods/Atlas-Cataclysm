@@ -39,6 +39,7 @@
 ## X-Category: Map
 ## X-Credits: Dan Gilbert, Lothaer, Dynaletik, dubcat
 ## X-Date: @project-date-iso@
+## X-License: GPL-2.0-or-later
 ## X-Website: https://www.curseforge.com/wow/addons/atlas-cataclysm
 ## X-Curse-Project-ID: 44905
 ## X-WoWI-ID: 21647
